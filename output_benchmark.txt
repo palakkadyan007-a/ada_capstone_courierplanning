@@ -1,0 +1,18 @@
+parcels  nodes  stops |      sort  knapsack  dijkstra    tsp_nn | route km
+     20     15      7 |    0.04ms    1.00ms    0.13ms    0.01ms | 69
+    100     50     27 |    0.30ms    5.06ms    1.62ms    0.07ms | 323
+    500    200     56 |    0.91ms   17.45ms   10.37ms    0.19ms | 709
+   1000    400     74 |    2.09ms   37.09ms   31.37ms    0.34ms | 883
+   2000    800     91 |    4.27ms   68.43ms   85.16ms    0.53ms | 1409
+   4000   1500     96 |    9.41ms  134.02ms  192.06ms    0.78ms | 1853
+
+Sorting comparison (ms):
+parcels     merge     quick  insertion
+     20      0.03      0.03       0.02
+    100      0.23      0.28       0.37
+    500      1.03      1.48       8.98
+   1000      1.98      2.91      35.04
+   2000      4.48      7.07     148.13
+   4000     10.43     16.81     777.39
+
+Saved runtime_chart.png
